@@ -83,6 +83,7 @@ export function createTourB(wtml: WtmlLoaderReturn): TourSetup[] {
     },
     {
       id: "roman-explore",
+      instructional: true,
       title: "",
       text: tourBText["roman-explore"].text,
       showGesture: true,
@@ -105,6 +106,7 @@ export function createTourB(wtml: WtmlLoaderReturn): TourSetup[] {
     },
     {
       id: "roman-fov",
+      instructional: true,
       title: "",
       text: tourBText["roman-fov"].text,
       showGesture: false,
@@ -124,6 +126,7 @@ export function createTourB(wtml: WtmlLoaderReturn): TourSetup[] {
     },
     {
       id: "slider",
+      instructional: true,
       title: "",
       text: tourBText["slider"].text,
       setup: async () => {
@@ -186,6 +189,7 @@ export function createTourB(wtml: WtmlLoaderReturn): TourSetup[] {
     },
     {
       id: "objects",
+      instructional: true,
       title: "",
       text: tourBText["objects"].text,
       setup: async () => {
@@ -209,6 +213,7 @@ export function createTourB(wtml: WtmlLoaderReturn): TourSetup[] {
     {
       // where to next
       id: "where-next",
+      instructional: true,
       title: "",
       text: tourBText["where-next"].text,
       
