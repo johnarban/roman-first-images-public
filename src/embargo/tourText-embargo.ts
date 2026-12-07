@@ -6,7 +6,7 @@ export const tourFText = {
   "intro": { "text": [
     "The center of our galaxy is a treasure trove of stars."] },
   "zoom-out": { "text": [
-    "Roman can see so much of the sky in just a few pointings."] },
+    "Roman's infrared view can pierce through the dust to see the heart of the Milky Way, coving incrediblely large scales with incredible detail."] },
   "zoom-in": { "text": [
     "Use the slider to compare Hubble's view with Roman's."] },
   "explore": { "text": [
@@ -193,11 +193,11 @@ export const tourEText = {
   "title": "Giant Lenticular Galaxy",
   "initialPosition": { "raDeg": 50.67626086792143, "decDeg": -37.20534601413754, "zoomDeg": 0.32349727009402635, "rollDeg": 0 },
   "intro": { "text": [
-    "Roman will enable to precise study of distant galaxies and the stars around them. This galaxy, Fornax A is......"] },
+    "Roman can view distant galaxies in incredible detail. Here we see Fornax A, a beautiful lenticular galaxy"] },
   "zoom-out": { "text": [
-    "Roman can see so much of the sky in just a few pointings."] },
+    "Which Roman captures within a single view!"] },
   "zoom-in": { "text": [
-    "Use the slider to compare Hubble's view with Roman's."] },
+    "Use the slider to compare Hubble's view with Roman's. Hubble could only see a little bit of the galaxy"] },
   "explore": { "text": [
     "Click on an object to learn more."] },
   "roman-explore": { "text": [
