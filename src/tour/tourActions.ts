@@ -1,6 +1,6 @@
 import { ref, watch } from "vue";
 import { engineStore } from "@wwtelescope/engine-pinia";
-import { ImageSetLayer, WWTControl } from "@wwtelescope/engine";
+import { ImageSetLayer, WWTControl, type Place } from "@wwtelescope/engine";
 import { D2R, R2D } from "@wwtelescope/astro";
 import type { WtmlLoaderReturn } from "../composables/useWtmlLoader";
 import { comparisons, type ComparisonKey } from "../disembargo";
@@ -329,6 +329,21 @@ export function flyToMainImage(wtml: WtmlLoaderReturn, duration: number) {
     },
     duration,
   );
+}
+
+// a place's view: its center, roll and zoom
+export function viewFromPlace(place: Place): View {
+  return {
+    raDeg: place.get_RA() * 15,
+    decDeg: place.get_dec(),
+    zoomDeg: place.get_zoomLevel() * 1.0,
+    rollDeg: place.get_camParams().rotation * R2D,
+  };
+}
+
+// the same view at another zoom
+export function withZoom(view: View, zoomDeg: number): View {
+  return { ...view, zoomDeg };
 }
 
 export function flyToComparison(key: ComparisonKey, duration: number) {
