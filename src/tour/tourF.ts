@@ -130,7 +130,6 @@ export function createTourF(wtml: WtmlLoaderReturn): TourSetup[] {
     {
       // where to next
       id: "where-next",
-      instructional: true,
       title: "",
       text: tourFText["where-next"].text,
 

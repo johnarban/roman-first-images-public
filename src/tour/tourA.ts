@@ -133,7 +133,6 @@ export function createTourA(wtml: WtmlLoaderReturn): TourSetup[] {
     {
       // where to next
       id: "where-next",
-      instructional: true,
       title: "",
       text: tourAText["where-next"].text,
 
